@@ -1,0 +1,121 @@
+company_name,industry,employee_count,revenue,location,website
+CloudSystems 1,SaaS,115,$88.9M,"Melbourne, Australia",https://cloudsystems1.com
+InfoDynamics 2,Gaming,83,$61.63M,"San Francisco, USA",https://infodynamics2.com
+CoreSolutions 3,PropTech,429,$97.51M,"San Francisco, USA",https://coresolutions3.com
+AlphaAnalytics 4,Gaming,279,$14.06M,"Hyderabad, India",https://alphaanalytics4.com
+InfoAI 5,HRTech,1347,$65.27M,"Hyderabad, India",https://infoai5.com
+InfoNetworks 6,EdTech,159,$85.14M,"New York, USA",https://infonetworks6.com
+CloudSolutions 7,EdTech,35,$46.85M,"Berlin, Germany",https://cloudsolutions7.com
+CloudAI 8,E-commerce,307,$84.81M,"Boston, USA",https://cloudai8.com
+ApexMetrics 9,E-commerce,767,$46.78M,"Melbourne, Australia",https://apexmetrics9.com
+NeoMetrics 10,Logistics,79,$97.0M,"Hyderabad, India",https://neometrics10.com
+DeepSystems 11,Cybersecurity,192,$79.34M,"Hyderabad, India",https://deepsystems11.com
+PulseMetrics 12,Biotech,271,$90.15M,"Mumbai, India",https://pulsemetrics12.com
+PulseDynamics 13,AdTech,1121,$12.73M,"New York, USA",https://pulsedynamics13.com
+ProtoSystems 14,Healthcare,70,$47.4M,"Amsterdam, Netherlands",https://protosystems14.com
+NovaNetworks 15,MarTech,65,$82.44M,"Melbourne, Australia",https://novanetworks15.com
+AlphaWorks 16,Logistics,761,$2.38M,"Vancouver, Canada",https://alphaworks16.com
+CoreAnalytics 17,Robotics,191,$20.04M,"Chicago, USA",https://coreanalytics17.com
+CoreNetworks 18,SaaS,68,$111.63M,"London, UK",https://corenetworks18.com
+NeoLabs 19,Cloud Infrastructure,1349,$98.29M,"Melbourne, Australia",https://neolabs19.com
+AlphaAnalytics 20,Healthcare,481,$64.27M,"Amsterdam, Netherlands",https://alphaanalytics20.com
+BrightSolutions 21,PropTech,553,$49.08M,"Bangalore, India",https://brightsolutions21.com
+NovaNetworks 22,Biotech,315,$4.48M,"Melbourne, Australia",https://novanetworks22.com
+NeoDynamics 23,Cloud Infrastructure,30,$29.02M,"New York, USA",https://neodynamics23.com
+ProtoAI 24,Artificial Intelligence,1285,$27.28M,"Seattle, USA",https://protoai24.com
+EdgeDynamics 25,LegalTech,1426,$24.47M,"Austin, USA",https://edgedynamics25.com
+CloudTech 26,HRTech,57,$81.46M,"Austin, USA",https://cloudtech26.com
+DataTech 27,Logistics,794,$18.54M,"Chicago, USA",https://datatech27.com
+DeepSoft 28,Cloud Infrastructure,34,$78.95M,"Melbourne, Australia",https://deepsoft28.com
+ProtoLabs 29,Artificial Intelligence,770,$59.31M,"Los Angeles, USA",https://protolabs29.com
+ProtoTech 30,Data Analytics,201,$111.33M,"Berlin, Germany",https://prototech30.com
+DeepTech 31,PropTech,171,$37.01M,"New York, USA",https://deeptech31.com
+ApexWorks 32,PropTech,33,$70.93M,"Sydney, Australia",https://apexworks32.com
+PulseNetworks 33,E-commerce,145,$10.09M,"Boston, USA",https://pulsenetworks33.com
+CloudSolutions 34,AdTech,37,$75.09M,"Mumbai, India",https://cloudsolutions34.com
+CloudDynamics 35,LegalTech,333,$30.16M,"Hyderabad, India",https://clouddynamics35.com
+QuantumMetrics 36,EdTech,59,$56.08M,"Paris, France",https://quantummetrics36.com
+InfoSystems 37,PropTech,335,$105.94M,"Toronto, Canada",https://infosystems37.com
+BlueWorks 38,E-commerce,478,$74.18M,"Sydney, Australia",https://blueworks38.com
+DataMetrics 39,PropTech,199,$33.21M,"Austin, USA",https://datametrics39.com
+EdgeNetworks 40,Healthcare,509,$26.02M,"Vancouver, Canada",https://edgenetworks40.com
+CoreSoft 41,MarTech,524,$7.2M,"Manchester, UK",https://coresoft41.com
+AlphaAnalytics 42,MarTech,1164,$68.19M,"Austin, USA",https://alphaanalytics42.com
+InfoWorks 43,Healthcare,84,$52.71M,"New York, USA",https://infoworks43.com
+DeepAI 44,Data Analytics,52,$43.73M,"Melbourne, Australia",https://deepai44.com
+PulseTech 45,EnergyTech,99,$117.19M,"Chicago, USA",https://pulsetech45.com
+PulseTech 46,SaaS,1401,$96.66M,"Toronto, Canada",https://pulsetech46.com
+DeepAnalytics 47,FinTech,1479,$28.25M,"Berlin, Germany",https://deepanalytics47.com
+BlueWorks 48,Cloud Infrastructure,797,$40.73M,"Boston, USA",https://blueworks48.com
+AlphaWorks 49,HRTech,404,$112.83M,"Austin, USA",https://alphaworks49.com
+PulseWorks 50,E-commerce,711,$42.79M,"Manchester, UK",https://pulseworks50.com
+BrightDynamics 51,Robotics,495,$7.24M,"Mumbai, India",https://brightdynamics51.com
+DataNetworks 52,PropTech,172,$44.98M,"Boston, USA",https://datanetworks52.com
+CloudAI 53,EnergyTech,263,$61.84M,"Mumbai, India",https://cloudai53.com
+BlueTech 54,EdTech,1030,$81.92M,"Chicago, USA",https://bluetech54.com
+ApexDynamics 55,EdTech,200,$26.8M,"Paris, France",https://apexdynamics55.com
+ApexMetrics 56,Logistics,136,$62.32M,"Chicago, USA",https://apexmetrics56.com
+CloudSystems 57,EdTech,524,$13.02M,"Toronto, Canada",https://cloudsystems57.com
+CloudWorks 58,Cloud Infrastructure,98,$118.1M,"Amsterdam, Netherlands",https://cloudworks58.com
+ProtoSystems 59,Biotech,193,$86.76M,"Hyderabad, India",https://protosystems59.com
+NovaTech 60,Cloud Infrastructure,39,$93.85M,"Toronto, Canada",https://novatech60.com
+QuantumWorks 61,Robotics,59,$55.86M,"Berlin, Germany",https://quantumworks61.com
+CloudNetworks 62,PropTech,1053,$100.01M,"Melbourne, Australia",https://cloudnetworks62.com
+NovaAnalytics 63,IoT,584,$92.37M,"Sydney, Australia",https://novaanalytics63.com
+NovaMetrics 64,Cloud Infrastructure,239,$29.67M,"Manchester, UK",https://novametrics64.com
+BlueNetworks 65,Artificial Intelligence,99,$85.36M,"Boston, USA",https://bluenetworks65.com
+BrightTech 66,Logistics,139,$100.28M,"Hyderabad, India",https://brighttech66.com
+PulseDynamics 67,SaaS,78,$113.24M,"London, UK",https://pulsedynamics67.com
+AlphaTech 68,Gaming,175,$59.61M,"Vancouver, Canada",https://alphatech68.com
+BrightSoft 69,SaaS,1295,$87.45M,"Berlin, Germany",https://brightsoft69.com
+PulseAnalytics 70,EnergyTech,64,$11.91M,"Mumbai, India",https://pulseanalytics70.com
+QuantumSoft 71,E-commerce,113,$55.65M,"Manchester, UK",https://quantumsoft71.com
+AlphaTech 72,MarTech,78,$57.5M,"Melbourne, Australia",https://alphatech72.com
+DataAI 73,Cloud Infrastructure,71,$91.0M,"Toronto, Canada",https://dataai73.com
+NeoLabs 74,EnergyTech,39,$68.55M,"Los Angeles, USA",https://neolabs74.com
+NovaWorks 75,MarTech,79,$93.78M,"Chicago, USA",https://novaworks75.com
+DeepSystems 76,LegalTech,1189,$48.81M,"Los Angeles, USA",https://deepsystems76.com
+InfoDynamics 77,Cloud Infrastructure,36,$95.95M,"Paris, France",https://infodynamics77.com
+AlphaLabs 78,HRTech,64,$61.7M,"Manchester, UK",https://alphalabs78.com
+DataTech 79,IoT,1250,$85.46M,"Mumbai, India",https://datatech79.com
+QuantumWorks 80,Robotics,1427,$56.86M,"Paris, France",https://quantumworks80.com
+DeepAI 81,Cloud Infrastructure,849,$69.24M,"Hyderabad, India",https://deepai81.com
+BlueLabs 82,IoT,449,$96.14M,"Manchester, UK",https://bluelabs82.com
+DeepDynamics 83,MarTech,65,$30.48M,"Mumbai, India",https://deepdynamics83.com
+NovaNetworks 84,Cloud Infrastructure,1328,$54.88M,"San Francisco, USA",https://novanetworks84.com
+InfoWorks 85,Cloud Infrastructure,324,$57.84M,"Sydney, Australia",https://infoworks85.com
+BlueTech 86,PropTech,559,$38.18M,"Toronto, Canada",https://bluetech86.com
+InfoWorks 87,Cybersecurity,95,$24.6M,"Munich, Germany",https://infoworks87.com
+DeepWorks 88,LegalTech,78,$100.25M,"London, UK",https://deepworks88.com
+NeoAI 89,E-commerce,81,$34.37M,"New York, USA",https://neoai89.com
+CoreWorks 90,Healthcare,70,$104.98M,"Paris, France",https://coreworks90.com
+DeepSoft 91,IoT,294,$113.05M,"Munich, Germany",https://deepsoft91.com
+InfoSystems 92,AdTech,61,$19.9M,"Paris, France",https://infosystems92.com
+DeepSystems 93,Cloud Infrastructure,151,$93.53M,"Hyderabad, India",https://deepsystems93.com
+NovaSoft 94,EdTech,67,$73.94M,"Austin, USA",https://novasoft94.com
+AlphaSolutions 95,Cybersecurity,164,$22.51M,"Boston, USA",https://alphasolutions95.com
+QuantumLabs 96,Gaming,504,$5.85M,"London, UK",https://quantumlabs96.com
+EdgeWorks 97,Biotech,167,$52.17M,"Melbourne, Australia",https://edgeworks97.com
+NeoMetrics 98,Healthcare,47,$21.58M,"London, UK",https://neometrics98.com
+ApexWorks 99,LegalTech,263,$84.57M,"Vancouver, Canada",https://apexworks99.com
+CoreNetworks 100,IoT,640,$88.68M,"Amsterdam, Netherlands",https://corenetworks100.com
+DeepLabs 101,Artificial Intelligence,44,$119.95M,"Vancouver, Canada",https://deeplabs101.com
+ApexLabs 102,E-commerce,533,$23.42M,"Paris, France",https://apexlabs102.com
+BrightMetrics 103,IoT,378,$39.88M,"Austin, USA",https://brightmetrics103.com
+ProtoAnalytics 104,Logistics,895,$98.0M,"Melbourne, Australia",https://protoanalytics104.com
+DataSoft 105,Artificial Intelligence,718,$104.06M,"San Francisco, USA",https://datasoft105.com
+CloudNetworks 106,Biotech,296,$75.47M,"Munich, Germany",https://cloudnetworks106.com
+CloudSoft 107,Data Analytics,481,$53.7M,"Munich, Germany",https://cloudsoft107.com
+InfoLabs 108,EnergyTech,45,$67.17M,"Boston, USA",https://infolabs108.com
+NeoSystems 109,Biotech,278,$62.05M,"Vancouver, Canada",https://neosystems109.com
+BrightSoft 110,IoT,748,$24.49M,"Amsterdam, Netherlands",https://brightsoft110.com
+CoreWorks 111,Healthcare,1408,$42.11M,"Sydney, Australia",https://coreworks111.com
+DeepLabs 112,EdTech,1193,$104.1M,"Berlin, Germany",https://deeplabs112.com
+CoreSoft 113,HRTech,1156,$55.73M,"Manchester, UK",https://coresoft113.com
+ProtoSolutions 114,Cloud Infrastructure,1476,$7.15M,"Munich, Germany",https://protosolutions114.com
+EdgeTech 115,AdTech,755,$115.85M,"Seattle, USA",https://edgetech115.com
+CoreDynamics 116,Logistics,702,$3.81M,"Seattle, USA",https://coredynamics116.com
+BrightMetrics 117,Healthcare,600,$75.54M,"Hyderabad, India",https://brightmetrics117.com
+CloudSystems 118,Logistics,473,$75.96M,"Munich, Germany",https://cloudsystems118.com
+ProtoNetworks 119,Data Analytics,320,$119.7M,"Boston, USA",https://protonetworks119.com
+BrightSystems 120,FinTech,58,$7.43M,"New York, USA",https://brightsystems120.com
